@@ -1,0 +1,18 @@
+{
+  "vlr_count": 2,
+  "vlrs": [
+    {
+      "index": 0,
+      "user_id": "copc",
+      "record_id": 1,
+      "description": "COPC info VLR"
+    },
+    {
+      "index": 1,
+      "user_id": "LASF_Projection",
+      "record_id": 2112,
+      "description": ""
+    }
+  ],
+  "errors": []
+}
